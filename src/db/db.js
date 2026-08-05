@@ -12,4 +12,4 @@ async function connectdb(){
 module.exports = connectdb;   // connection command is going to done in server.js
 
 
-// mongoose connects the -> server to databse
+// mongoose connects the -> server to database 
